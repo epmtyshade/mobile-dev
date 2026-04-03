@@ -1,0 +1,20 @@
+# Сгенерированные файлы Dart
+.dart_tool/
+.packages
+build/
+*.snapshot
+
+# Локальные логи
+logs/
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/*
+!.vscode/launch.json
+
+# ОС
+Thumbs.db
+desktop.ini
+.DS_Store
